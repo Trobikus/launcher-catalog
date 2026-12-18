@@ -38,3 +38,11 @@ Der Launcher akzeptiert nur Kataloge, die mit einem in `trust_config.json` einge
 1. `cargo run --example sign_tool -- keygen <pfad>/grimoire-pkg.key grimoire-2027-a` (im Ordner `src-tauri` des Launchers) den Schlüssel erzeugt. Die Schlüsseldatei **nie** einchecken und sichern.
 2. Der ausgegebene Eintrag in `keys` von `trust_config.json` kommt (mit `publisherId` `grimoire-interactive`).
 3. Ein neuer Launcher-Release erscheint.
+
+## Spiel-Releases signieren
+
+Jedes Release-Asset braucht ein signiertes `<asset>.manifest.json` im selben Release (bindet an SHA-256 und Größe). Nach **jedem** neuen Release des Spiels erneut ausführen:
+
+    .\sign-release.ps1 -Repo Trobikus/archiv-des-vergessens-2 -AssetName archiv-des-vergessens-2.zip -LauncherRepo <Launcher-Quellordner> -KeyFile "$env:USERPROFILE\.grimoire\grimoire-pkg.key" -KeyId grimoire-2027-a
+
+Das Skript lädt das Asset, erzeugt und signiert das Manifest und lädt es per `gh` ins Release hoch. Ohne Manifest gilt für Ashen Crown und Archiv des Vergessens bis 2027-06-30 eine Übergangsregel, danach wird unsigniert abgelehnt.
