@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "games": [
+    {
+      "publisherId": "grimoire-interactive",
+      "owner": "Trobikus",
+      "name": "mein-spiel",
+      "title": "Mein Spiel",
+      "description": "Kurze Beschreibung für den Store.",
+      "assetPattern": "mein-spiel.zip",
+      "coverUrl": "https://raw.githubusercontent.com/Trobikus/mein-spiel/main/cover.png"
+    }
+  ]
+}
