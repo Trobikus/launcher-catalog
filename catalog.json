@@ -1,0 +1,8 @@
+{
+  "payload": "{\r\n  \"schemaVersion\": 1,\r\n  \"games\": []\r\n}\r\n",
+  "signature": {
+    "algorithm": "ed25519",
+    "keyId": "grimoire-2027-a",
+    "signature": "dkmk4Wxd/UZ9W0QQiYouAdTpyyWs8S5uCUW23/w51PE9bn9kl/zwnKjjkQBDSbJzWmHubRWZgA6goApFVVlSCw=="
+  }
+}
